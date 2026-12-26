@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **项目已停止维护（Archived · 2026-12-27）**  
+> 因 Google Antigravity（反重力）已原生支持中文界面与代理配置，本项目不再需要继续维护，现已归档为只读状态。历史文档与脚本仅作留档参考，请直接使用官方原生能力。
+
 # Google Antigravity 中文汉化与 Clash 代理一键分流套件
 
 <p align="center">
